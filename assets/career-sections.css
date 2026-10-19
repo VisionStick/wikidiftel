@@ -1,0 +1,62 @@
+/* DIFTEL SJ · secciones "La carrera en números", "Lo que contamos en redes" y acceso al FAQ.
+   Reutiliza las variables de tema de landing.css (warm / light / dark). */
+
+/* ---------- La carrera en números ---------- */
+.career-numbers { margin-top: 26px; }
+.career-numbers-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 14px; margin-bottom: 16px; }
+.career-numbers-head h2 { margin: 6px 0 0; color: var(--text-strong); font-size: clamp(26px, 3.2vw, 40px); letter-spacing: -.03em; }
+.career-numbers-head p { margin: 0; max-width: 460px; color: var(--muted); font-size: 14px; line-height: 1.6; }
+.career-stat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.career-stat { padding: 22px 20px; border: 1px solid var(--line); border-radius: 20px; background: var(--surface); box-shadow: var(--shadow); }
+.career-stat strong { display: block; color: var(--text-strong); font-size: clamp(30px, 4vw, 44px); line-height: 1; letter-spacing: -.03em; }
+.career-stat span { display: block; margin-top: 9px; color: var(--muted); font-size: 12.5px; font-weight: 750; line-height: 1.45; }
+.career-stat em { display: inline-block; margin-top: 10px; font-style: normal; font-size: 11px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; color: var(--blue); }
+.career-sources { margin: 14px 0 0; color: var(--muted); font-size: 11.5px; line-height: 1.7; }
+.career-sources a { color: var(--blue); font-weight: 750; text-decoration: underline; text-underline-offset: 2px; }
+
+/* ---------- Lo que contamos en redes ---------- */
+.social-section { margin-top: 68px; }
+.social-layout { display: grid; gap: 26px; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); align-items: start; }
+.social-intro { min-width: 0; }
+.social-intro h2 { margin: 8px 0 12px; color: var(--text-strong); font-size: clamp(28px, 3.4vw, 42px); letter-spacing: -.03em; }
+.social-intro h2 a { color: inherit; text-decoration: none; }
+.social-intro h2 a:hover { text-decoration: underline; text-underline-offset: 4px; text-decoration-color: color-mix(in srgb, var(--cyan) 60%, transparent); }
+.social-intro p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.7; }
+.social-accounts { display: grid; gap: 9px; margin-top: 18px; }
+.social-account { display: flex; align-items: center; gap: 10px; padding: 11px 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--text-strong); font-size: 13.5px; font-weight: 800; }
+.social-account small { display: block; color: var(--muted); font-size: 11.5px; font-weight: 650; }
+.social-account svg { width: 19px; height: 19px; flex: 0 0 auto; color: var(--blue); }
+.social-account:hover { border-color: color-mix(in srgb, var(--cyan) 55%, var(--line)); }
+.social-rail { display: grid; grid-auto-flow: column; grid-auto-columns: 200px; gap: 12px; overflow-x: auto; padding-bottom: 10px; scroll-snap-type: x mandatory; min-width: 0; }
+.social-card { scroll-snap-align: start; border: 1px solid var(--line); border-radius: 18px; overflow: hidden; background: var(--surface); box-shadow: var(--shadow); display: flex; flex-direction: column; transition: transform .2s ease, border-color .2s ease; }
+.social-card:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--cyan) 45%, var(--line)); }
+.social-thumb { position: relative; display: block; aspect-ratio: 9 / 16; background: var(--surface-2); overflow: hidden; }
+.social-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.social-badge { position: absolute; top: 9px; left: 9px; z-index: 2; pointer-events: none; display: inline-flex; align-items: center; gap: 5px; padding: 4px 9px; border-radius: 999px; background: rgba(0,0,0,.62); color: #fff; font-size: 10.5px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
+.social-badge svg { width: 12px; height: 12px; }
+.social-player { width: 100%; height: 100%; border: 0; display: block; background: #000; }
+.social-body { padding: 13px 14px 16px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+.social-body h3 { margin: 0; color: var(--text-strong); font-size: 14.5px; line-height: 1.35; }
+.social-body time { color: var(--muted); font-size: 11.5px; font-weight: 700; }
+.social-body .social-open { margin-top: auto; color: var(--blue); font-size: 12.5px; font-weight: 850; text-decoration: none; }
+.social-body .social-open:hover { text-decoration: underline; text-underline-offset: 2px; }
+.social-rail-hint { margin: 8px 0 0; color: var(--muted); font-size: 11.5px; }
+.social-rail-hint a { color: var(--blue); font-weight: 750; }
+
+/* ---------- Acceso al FAQ ---------- */
+.faq-access { margin-top: 64px; padding: 34px; border-radius: 26px; border: 1px solid var(--line); background: linear-gradient(135deg, color-mix(in srgb, var(--blue) 8%, var(--surface)), color-mix(in srgb, var(--cyan) 10%, var(--surface))); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
+.faq-access h2 { margin: 6px 0 8px; color: var(--text-strong); font-size: clamp(24px, 3vw, 36px); letter-spacing: -.02em; }
+.faq-access p { margin: 0; max-width: 560px; color: var(--muted); font-size: 15px; line-height: 1.65; }
+.faq-access-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+@media (max-width: 900px) {
+  .career-stat-grid { grid-template-columns: repeat(2, 1fr); }
+  .social-layout { grid-template-columns: minmax(0, 1fr); }
+  .social-rail { grid-auto-columns: minmax(160px, 74%); }
+}
+@media (max-width: 560px) {
+  .career-stat { padding: 18px 16px; }
+  .faq-access { padding: 24px 20px; }
+  .faq-access-actions { width: 100%; }
+  .faq-access-actions .button { width: 100%; }
+}

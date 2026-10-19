@@ -24,6 +24,7 @@ Los usuarios **no suben archivos directamente a la página**. La participación 
   - `/talleres/diftel/` — Simulador interactivo de redes (mensajes, juego, topología).
 - `/comunidad/` — Archivo comunitario y directorio.
 - `/buscar/` — Página de búsqueda estática.
+- `/faq/` — Preguntas frecuentes de la carrera, con respuestas citadas y asistente.
 - `/buzon/` — Página informativa sobre el nuevo flujo de participación.
 
 ## Malla y ramos
@@ -67,6 +68,11 @@ La interfaz busca sentirse estudiantil, cálida y clara: tonos azul oscuro/cyan,
 - `assets/course-reviews-stable.js` — Interfaz comunitaria de opiniones y reacciones.
 - `assets/ramo-biblioteca-externa.js` — Mapa código de ramo → biblioteca externa.
 - `assets/ramo-progression-links.js` — Navegación clickeable entre ramo previo y siguiente.
+- `assets/faq-data.js` — Base de conocimiento del FAQ y del asistente (preguntas, respuestas y categorías).
+- `assets/chatbot.js` + `assets/chatbot.css` — Asistente flotante de consultas frecuentes y acceso al DM de Instagram.
+- `assets/career-sections.css` — Estilos de las secciones "La carrera en números" y "Lo que contamos en redes".
+- `assets/community-gallery-data.js` — Carpetas y fotos de la galería de comunidad (fuente única).
+- `assets/community-photos.js` — Galería por carpetas, vista carrusel/lista y visor ampliado.
 - `assets/*.css` — Estilos visuales del portal.
 
 
