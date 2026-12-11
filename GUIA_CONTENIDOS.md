@@ -39,23 +39,22 @@ Usar como archivo visual y narrativo de la carrera. Sirve para recuerdos, bienve
 
 ### Galería de fotos
 
-La galería es un carrusel con espacios reservados. Cada foto vive en su propia slide con título y fecha, así la galería puede crecer sin desordenarse.
+La galería está ordenada en **carpetas** (Ferias y difusión, Talleres y clases, Comunidad, Equipo). Arriba se elige la carpeta y cada persona puede ver esas fotos **como carrusel** o **como lista**; al tocar una foto se abre el visor a pantalla completa.
+
+Todo se edita en un solo archivo: `assets/community-gallery-data.js`. Ahí viven las carpetas y las fotos.
 
 Para publicar una foto:
 
-1. Guardar la imagen en `assets/fotos/` (proporción 4:3, alrededor de 1200 px de ancho).
-2. En `comunidad/index.html`, buscar el `<li class="photo-slide is-placeholder">` que corresponda.
-3. Reemplazar el bloque `<div class="photo-frame">…</div>` por la imagen:
+1. Optimizar la imagen (ideal: lado mayor ~1500 px, menos de 400 KB) y guardarla dentro de la carpeta que corresponda, por ejemplo `assets/fotos/ferias/`.
+2. Agregar una línea al arreglo `photos` de `assets/community-gallery-data.js`:
 
-```html
-<img src="../assets/fotos/nombre-de-la-foto.jpg" alt="Descripción de la foto" loading="lazy">
+```js
+{ folder: 'ferias', src: '../assets/fotos/ferias/nombre-de-la-foto.jpg', title: 'Stand DIFTEL 2026', meta: 'Feria · DIFTEL', alt: 'Descripción de la foto' },
 ```
 
-4. Actualizar el título y la fecha en `.photo-caption`.
+3. La carpeta ya existe; si se necesita una nueva, agregarla al arreglo `folders` (con `id`, `name`, `blurb` y `tone`, donde `tone` es `cyan`, `yellow`, `coral`, `blue` o `green`).
 
-Mientras no haya imagen, la slide muestra el marcador "Foto por subir". El contador de la sección indica cuántas fotos están publicadas y cuántos espacios siguen libres.
-
-Cuando una foto ya está publicada, al tocarla se abre el visor a pantalla completa: se pasa con las flechas, con el teclado (← →) o deslizando, y se cierra con Esc o tocando el fondo.
+El contador de la sección se calcula solo a partir de los datos. Las fotos crudas sin optimizar van en `images/` (esa carpeta no se publica).
 
 Recordar que las fotos personales solo se suben con autorización de quienes aparecen.
 

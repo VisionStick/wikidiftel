@@ -1,18 +1,20 @@
 # assets/fotos
 
-Acá van las fotos de la galería de comunidad (bienvenidas, ferias, talleres, cierres de semestre).
-
-Formato recomendado: JPG, proporción 4:3, unos 1200 px de ancho (menos de 400 KB por foto).
-
-No hace crear subcarpetas: los nombres describen la actividad, por ejemplo:
+Fotos ya optimizadas de la galería de comunidad, ordenadas por carpeta:
 
 ```text
-bienvenida-2026.jpg
-feria-proyectos-2026.jpg
-taller-ctf-2026.jpg
+ferias/     stands, ferias y difusión
+talleres/   talleres, laboratorios y clases
+comunidad/  convivencia, generaciones y campus
+equipo/     el equipo de DIFTEL
 ```
 
-Para publicar una foto hay que reemplazar el marcador "Foto por subir" de la slide
-correspondiente en `comunidad/index.html`. El paso a paso está en `GUIA_CONTENIDOS.md`.
+Formato recomendado: JPG, lado mayor ~1500 px, idealmente menos de 400 KB por foto.
+
+Las fotos crudas sin optimizar (tal como salen de la cámara) van en `images/`, que no se
+publica en el sitio.
+
+Para agregar o mover fotos no se toca el HTML: se edita `assets/community-gallery-data.js`.
+El paso a paso está en `GUIA_CONTENIDOS.md`.
 
 Solo subir fotos de personas con su autorización.
