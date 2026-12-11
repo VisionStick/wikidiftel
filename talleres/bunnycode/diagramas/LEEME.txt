@@ -1,0 +1,8 @@
+Pon aquí tus fotos de montaje, con el nombre del proyecto (PNG, JPG, WEBP o GIF):
+
+led.png      1. LED parpadeante
+sem.png      2. Semáforo
+navidad.png  3. Luces de Navidad
+nombre.png   4. Tarjeta de nombre
+msg.png      5. Tarjeta de mensaje con movimiento
+conejo.png   6. Conejito en la pantalla

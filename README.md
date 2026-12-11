@@ -19,9 +19,10 @@ Los usuarios **no suben archivos directamente a la página**. La participación 
 - `/malla/` — Malla curricular y acceso a fichas de ramos.
 - `/ramo/` — Ficha individual de ramo, biblioteca externa y experiencia estudiantil.
 - `/proyectos/` — Archivo de proyectos de DIFTEL y estudiantes.
-- `/talleres/` — Talleres: CTF de Telemática y simulador interactivo de redes.
+- `/talleres/` — Talleres: CTF de Telemática, simulador interactivo de redes, BunnyCode y más actividades.
   - `/talleres/Taller_ctf.html` — CTF Telemática de 6 estaciones (archivo autocontenido, conserva su estilo propio).
   - `/talleres/diftel/` — Simulador interactivo de redes (mensajes, juego, topología).
+  - `/talleres/bunnycode/` — BunnyCode: proyectos guiados de Arduino con diagramas de montaje, código editable y conexión USB.
 - `/comunidad/` — Archivo comunitario y directorio.
 - `/buscar/` — Página de búsqueda estática.
 - `/faq/` — Preguntas frecuentes de la carrera, con respuestas citadas y asistente.
@@ -78,8 +79,14 @@ La interfaz busca sentirse estudiantil, cálida y clara: tonos azul oscuro/cyan,
 - `assets/faq-data.js` — Base de conocimiento del FAQ y del asistente (preguntas, respuestas y categorías).
 - `assets/chatbot.js` + `assets/chatbot.css` — Asistente flotante de consultas frecuentes y acceso al DM de Instagram.
 - `assets/career-sections.css` — Estilos de las secciones "La carrera en números" y "Lo que contamos en redes".
-- `assets/community-gallery-data.js` — Carpetas y fotos de la galería de comunidad (fuente única).
+- `assets/site-content.js` — Contenido remoto (secciones y fotos) con respaldo local.
+- `assets/home-dynamic.js` — Orden/visibilidad de secciones y tablero de avisos de la portada.
+- `assets/notice-board.css` — Estilos del tablero de avisos.
+- `assets/community-gallery-data.js` — Carpetas y fotos base de la galería de comunidad.
 - `assets/community-photos.js` — Galería por carpetas, vista carrusel/lista y visor ampliado.
+- `admin/` + `assets/admin-content.js` + `assets/admin-content.css` — Panel de contenido (secciones, avisos y galería).
+- `supabase/site-content.sql` — Tablas, RPC y Storage del contenido editable.
+- `assets/404.css` — Estilos de la página 404.
 - `assets/*.css` — Estilos visuales del portal.
 
 
